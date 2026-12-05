@@ -1,0 +1,20 @@
+{
+  "name": "bcdoc",
+  "package": "bcdoc",
+  "version": "1.0.0",
+  "title": "مكتبة bcdoc — مكتبة bcdoc للغة APL للغة APL",
+  "description": "مكتبة bcdoc للغة APL. كلمات عربية للغة APL تلف حزمة bcdoc.",
+  "entry": "bcdoc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bcdoc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bcdoc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bcdoc"
+}
